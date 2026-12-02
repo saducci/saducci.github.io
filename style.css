@@ -1,3 +1,10 @@
+@font-face {
+    font-family: "Press Start 2P";
+    font-style: normal;
+    font-weight: 400;
+    src: url("fonts/press-start-2p.ttf") format("truetype");
+}
+
 * {
     box-sizing: border-box;
     -webkit-font-smoothing: none;
@@ -58,6 +65,55 @@ header {
 
 .nes-container p {
     margin: 0 0 1rem;
+}
+
+
+/* Tab navigation */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.site-nav .nes-btn {
+    min-width: 140px;
+    text-align: center;
+}
+
+
+/* Articles */
+.article {
+    border-top: 4px solid #e6dcc8;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.article:first-of-type {
+    border-top: none;
+    padding-top: 0;
+}
+
+.article-title {
+    font-size: 14px;
+    margin: 0 0 8px;
+    color: #b05a2e;
+}
+
+.article-date {
+    font-size: 10px;
+    color: #8a7a5c;
+    margin: 0 0 16px;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #2f2a24;
+    display: block;
+    margin: 16px auto;
+    image-rendering: pixelated;
 }
 
 
